@@ -8,9 +8,13 @@ Flutter апликација за рецепти со [TheMealDB API]
 рандом рецепт на денот.
 
 ## Screenshots
-| Категории | Јадења во категорија | Рецепт | Рандом рецепт |
-| --- | --- | --- | --- |
+| Категории | Јадења во категорија | 
+| --- | --- |
 | ![Categories](screenshots/categories.png) | ![Meals](screenshots/meals.png)
+
+
+| Рецепт | Рандом рецепт |
+| --- | --- |
 | ![Recipe](screenshots/recipe.png) | ![Random](screenshots/random.png) |
 
 ## Структура
